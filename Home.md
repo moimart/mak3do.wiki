@@ -1,6 +1,6 @@
 TODO:
 
-* Create tvOS target
+* Insert arbitrary geometry
 * Create watchOS target
 * Materials
 * Texture abstraction
@@ -9,3 +9,4 @@ TODO:
 
 DONE:
 * Port Game Controller API from mak3do 1.0 ✅
+* Create tvOS target ✅
