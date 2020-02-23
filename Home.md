@@ -8,7 +8,7 @@ TODO:
 * 2D UI support
 
 DONE:
-* macOS target
+* macOS target ✅
 * Materials ✅
 * Texture abstraction ✅
 * Port Game Controller API from mak3do 1.0 ✅
